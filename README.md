@@ -23,4 +23,3 @@ WorkPulse is **offline first**:
 - No accounts
 - Full data ownership — you can delete your database anytime
 
-Data lives here:
